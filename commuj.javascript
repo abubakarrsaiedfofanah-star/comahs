@@ -3768,7 +3768,7 @@ function initializeHadiths() {
 function loadAllHadiths() {
     const hadithRequest = frontendOnly
         ? Promise.resolve(getStaticApiData('getAllHadiths'))
-        : fetch('COMMUJ.php?action=getAll').then(response => response.json());
+        : fetch('commuj.php?action=getAll').then(response => response.json());
 
     return hadithRequest
         .then(data => {
@@ -3792,7 +3792,7 @@ function loadAllHadiths() {
 function loadDailyHadith() {
     const dailyRequest = frontendOnly
         ? Promise.resolve(getStaticApiData('getDailyHadith'))
-        : fetch('COMMUJ.php?action=getDaily').then(response => response.json());
+        : fetch('commuj.php?action=getDaily').then(response => response.json());
 
     return dailyRequest
         .then(data => {
